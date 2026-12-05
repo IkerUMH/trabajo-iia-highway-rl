@@ -1,0 +1,38 @@
+[
+  {
+    "method": "Random Agent",
+    "seed": 42,
+    "test_return_mean": 9.8764,
+    "test_return_std": 6.0747,
+    "test_success_rate": 8.0,
+    "test_collision_rate": 92.0,
+    "test_length_mean": 13.1,
+    "steps_to_threshold": null,
+    "mean_max_q": null,
+    "train_time_sec": 0.0
+  },
+  {
+    "method": "Random Agent",
+    "seed": 123,
+    "test_return_mean": 9.3235,
+    "test_return_std": 6.203,
+    "test_success_rate": 4.0,
+    "test_collision_rate": 96.0,
+    "test_length_mean": 12.58,
+    "steps_to_threshold": null,
+    "mean_max_q": null,
+    "train_time_sec": 0.0
+  },
+  {
+    "method": "Random Agent",
+    "seed": 2026,
+    "test_return_mean": 8.5488,
+    "test_return_std": 6.5883,
+    "test_success_rate": 12.0,
+    "test_collision_rate": 88.0,
+    "test_length_mean": 11.32,
+    "steps_to_threshold": null,
+    "mean_max_q": null,
+    "train_time_sec": 0.0
+  }
+]

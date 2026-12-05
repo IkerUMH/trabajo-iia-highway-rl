@@ -1,0 +1,6 @@
+hyperparam,value,return_mean,return_std,success_rate,collision_rate,length_mean,train_time_sec
+target_update_freq,1,21.0647,0.8892,96.67,3.33,30.0,122.31
+target_update_freq,10,21.0647,0.8892,96.67,3.33,30.0,117.05
+target_update_freq,50,20.8033,3.4483,96.67,3.33,29.13,118.34
+target_update_freq,200,11.7309,6.3631,10.0,90.0,14.63,118.47
+target_update_freq,500,12.2966,5.4723,10.0,90.0,15.17,118.18

@@ -1,0 +1,7 @@
+gymnasium==1.4.0
+highway-env==1.12.2
+numpy==2.4.6
+torch>=2.0.0
+matplotlib==3.10.0
+PyYAML==6.0.4
+pillow==11.3.0

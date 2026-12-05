@@ -1,0 +1,4 @@
+method,seed,test_return_mean,test_return_std,test_success_rate,test_collision_rate,test_length_mean,steps_to_threshold,mean_max_q,train_time_sec
+Double DQN,42,21.1202,0.755,100.0,0.0,30.0,500,6.0952,238.26
+Double DQN,123,21.1429,0.7384,100.0,0.0,30.0,2000,77.9892,222.7
+Double DQN,2026,20.9269,1.9806,98.0,2.0,29.62,1500,73.6429,230.97

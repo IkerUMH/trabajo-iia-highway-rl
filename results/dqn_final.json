@@ -1,0 +1,260 @@
+[
+  {
+    "method": "DQN",
+    "seed": 42,
+    "test_return_mean": 21.1202,
+    "test_return_std": 0.755,
+    "test_success_rate": 100.0,
+    "test_collision_rate": 0.0,
+    "test_length_mean": 30.0,
+    "steps_to_threshold": 500,
+    "mean_max_q": 6.0932,
+    "train_time_sec": 233.54,
+    "eval_history": [
+      {
+        "return_mean": 21.053554502369675,
+        "return_std": 1.037625494418229,
+        "success_rate": 90.0,
+        "collision_rate": 10.0,
+        "length_mean": 30.0,
+        "step": 500,
+        "epsilon": 0.6262041267270018
+      },
+      {
+        "return_mean": 7.481116890661343,
+        "return_std": 4.6444378846467504,
+        "success_rate": 0.0,
+        "collision_rate": 100.0,
+        "length_mean": 8.6,
+        "step": 1000,
+        "epsilon": 0.3994854691128702
+      },
+      {
+        "return_mean": 21.053554502369675,
+        "return_std": 1.037625494418229,
+        "success_rate": 90.0,
+        "collision_rate": 10.0,
+        "length_mean": 30.0,
+        "step": 1500,
+        "epsilon": 0.2619736521410083
+      },
+      {
+        "return_mean": 21.053554502369675,
+        "return_std": 1.037625494418229,
+        "success_rate": 90.0,
+        "collision_rate": 10.0,
+        "length_mean": 30.0,
+        "step": 2000,
+        "epsilon": 0.17856851907478205
+      },
+      {
+        "return_mean": 21.053554502369675,
+        "return_std": 1.037625494418229,
+        "success_rate": 90.0,
+        "collision_rate": 10.0,
+        "length_mean": 30.0,
+        "step": 2500,
+        "epsilon": 0.12798074869270387
+      },
+      {
+        "return_mean": 21.053554502369675,
+        "return_std": 1.037625494418229,
+        "success_rate": 90.0,
+        "collision_rate": 10.0,
+        "length_mean": 30.0,
+        "step": 3000,
+        "epsilon": 0.09729771494947075
+      },
+      {
+        "return_mean": 18.161144345753986,
+        "return_std": 7.494463948819609,
+        "success_rate": 80.0,
+        "collision_rate": 20.0,
+        "length_mean": 25.0,
+        "step": 3500,
+        "epsilon": 0.07868751425120257
+      },
+      {
+        "return_mean": 21.053554502369675,
+        "return_std": 1.037625494418229,
+        "success_rate": 90.0,
+        "collision_rate": 10.0,
+        "length_mean": 30.0,
+        "step": 4000,
+        "epsilon": 0.06739985694429747
+      }
+    ]
+  },
+  {
+    "method": "DQN",
+    "seed": 123,
+    "test_return_mean": 21.3648,
+    "test_return_std": 0.476,
+    "test_success_rate": 100.0,
+    "test_collision_rate": 0.0,
+    "test_length_mean": 30.0,
+    "steps_to_threshold": 2000,
+    "mean_max_q": 79.1059,
+    "train_time_sec": 221.46,
+    "eval_history": [
+      {
+        "return_mean": 11.533333333333337,
+        "return_std": 5.364492313143697,
+        "success_rate": 0.0,
+        "collision_rate": 100.0,
+        "length_mean": 14.7,
+        "step": 500,
+        "epsilon": 0.6262041267270018
+      },
+      {
+        "return_mean": 8.772755583684175,
+        "return_std": 5.860977624412262,
+        "success_rate": 0.0,
+        "collision_rate": 100.0,
+        "length_mean": 11.0,
+        "step": 1000,
+        "epsilon": 0.3994854691128702
+      },
+      {
+        "return_mean": 15.573577068676277,
+        "return_std": 8.971323327675773,
+        "success_rate": 60.0,
+        "collision_rate": 40.0,
+        "length_mean": 21.0,
+        "step": 1500,
+        "epsilon": 0.2619736521410083
+      },
+      {
+        "return_mean": 20.054349914290135,
+        "return_std": 6.097027560688344,
+        "success_rate": 90.0,
+        "collision_rate": 10.0,
+        "length_mean": 27.3,
+        "step": 2000,
+        "epsilon": 0.17856851907478205
+      },
+      {
+        "return_mean": 19.76112670175731,
+        "return_std": 6.010293406814702,
+        "success_rate": 90.0,
+        "collision_rate": 10.0,
+        "length_mean": 27.3,
+        "step": 2500,
+        "epsilon": 0.12798074869270387
+      },
+      {
+        "return_mean": 19.757793368423975,
+        "return_std": 6.009584898365515,
+        "success_rate": 90.0,
+        "collision_rate": 10.0,
+        "length_mean": 27.3,
+        "step": 3000,
+        "epsilon": 0.09729771494947075
+      },
+      {
+        "return_mean": 18.337620371851695,
+        "return_std": 7.577077774498119,
+        "success_rate": 80.0,
+        "collision_rate": 20.0,
+        "length_mean": 25.0,
+        "step": 3500,
+        "epsilon": 0.07868751425120257
+      },
+      {
+        "return_mean": 21.5399177339727,
+        "return_std": 0.4833964816654207,
+        "success_rate": 100.0,
+        "collision_rate": 0.0,
+        "length_mean": 30.0,
+        "step": 4000,
+        "epsilon": 0.06739985694429747
+      }
+    ]
+  },
+  {
+    "method": "DQN",
+    "seed": 2026,
+    "test_return_mean": 21.1202,
+    "test_return_std": 0.755,
+    "test_success_rate": 100.0,
+    "test_collision_rate": 0.0,
+    "test_length_mean": 30.0,
+    "steps_to_threshold": 2000,
+    "mean_max_q": 54.3255,
+    "train_time_sec": 228.05,
+    "eval_history": [
+      {
+        "return_mean": 9.095959944541281,
+        "return_std": 4.994502750348048,
+        "success_rate": 0.0,
+        "collision_rate": 100.0,
+        "length_mean": 12.3,
+        "step": 500,
+        "epsilon": 0.6262041267270018
+      },
+      {
+        "return_mean": 8.358668813911668,
+        "return_std": 3.4431892661655596,
+        "success_rate": 0.0,
+        "collision_rate": 100.0,
+        "length_mean": 11.2,
+        "step": 1000,
+        "epsilon": 0.3994854691128702
+      },
+      {
+        "return_mean": 11.533333333333337,
+        "return_std": 5.364492313143697,
+        "success_rate": 0.0,
+        "collision_rate": 100.0,
+        "length_mean": 14.7,
+        "step": 1500,
+        "epsilon": 0.2619736521410083
+      },
+      {
+        "return_mean": 21.053554502369675,
+        "return_std": 1.037625494418229,
+        "success_rate": 90.0,
+        "collision_rate": 10.0,
+        "length_mean": 30.0,
+        "step": 2000,
+        "epsilon": 0.17856851907478205
+      },
+      {
+        "return_mean": 21.053554502369675,
+        "return_std": 1.037625494418229,
+        "success_rate": 90.0,
+        "collision_rate": 10.0,
+        "length_mean": 30.0,
+        "step": 2500,
+        "epsilon": 0.12798074869270387
+      },
+      {
+        "return_mean": 21.053554502369675,
+        "return_std": 1.037625494418229,
+        "success_rate": 90.0,
+        "collision_rate": 10.0,
+        "length_mean": 30.0,
+        "step": 3000,
+        "epsilon": 0.09729771494947075
+      },
+      {
+        "return_mean": 21.053554502369675,
+        "return_std": 1.037625494418229,
+        "success_rate": 90.0,
+        "collision_rate": 10.0,
+        "length_mean": 30.0,
+        "step": 3500,
+        "epsilon": 0.07868751425120257
+      },
+      {
+        "return_mean": 21.053554502369675,
+        "return_std": 1.037625494418229,
+        "success_rate": 90.0,
+        "collision_rate": 10.0,
+        "length_mean": 30.0,
+        "step": 4000,
+        "epsilon": 0.06739985694429747
+      }
+    ]
+  }
+]

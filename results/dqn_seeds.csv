@@ -1,0 +1,4 @@
+method,seed,test_return_mean,test_return_std,test_success_rate,test_collision_rate,test_length_mean,steps_to_threshold,mean_max_q,train_time_sec
+DQN,42,21.1202,0.755,100.0,0.0,30.0,500,6.0932,233.54
+DQN,123,21.3648,0.476,100.0,0.0,30.0,2000,79.1059,221.46
+DQN,2026,21.1202,0.755,100.0,0.0,30.0,2000,54.3255,228.05

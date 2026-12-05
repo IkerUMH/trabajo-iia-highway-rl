@@ -1,0 +1,42 @@
+env_id: highway-v0
+gamma: 0.99
+seed: 42
+eval_episodes: 50
+env_config:
+  observation:
+    type: Kinematics
+    vehicles_count: 5
+    features:
+    - presence
+    - x
+    - y
+    - vx
+    - vy
+    normalize: true
+  action:
+    type: DiscreteMetaAction
+  lanes_count: 3
+  duration: 30
+  policy_frequency: 1
+  vehicles_count: 15
+  simulation_frequency: 5
+best_hyperparams:
+  lr: 0.0001
+  target_update_freq: 1
+final_experiment:
+  seeds:
+  - 42
+  - 123
+  - 2026
+  lr: 0.0001
+  target_update_freq: 10
+  total_steps: 4000
+  eval_every: 500
+  eval_episodes_during: 10
+  test_episodes: 50
+  epsilon_decay_steps: 1000
+  batch_size: 64
+  buffer_capacity: 15000
+  learning_starts: 200
+  hidden_dim: 128
+  grad_clip: 100.0

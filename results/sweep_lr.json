@@ -1,0 +1,52 @@
+[
+  {
+    "hyperparam": "lr",
+    "value": 5e-05,
+    "return_mean": 12.5256,
+    "return_std": 6.6249,
+    "success_rate": 10.0,
+    "collision_rate": 90.0,
+    "length_mean": 15.83,
+    "train_time_sec": 122.01
+  },
+  {
+    "hyperparam": "lr",
+    "value": 0.0001,
+    "return_mean": 20.8033,
+    "return_std": 3.4483,
+    "success_rate": 96.67,
+    "collision_rate": 3.33,
+    "length_mean": 29.13,
+    "train_time_sec": 119.97
+  },
+  {
+    "hyperparam": "lr",
+    "value": 0.0005,
+    "return_mean": 19.2333,
+    "return_std": 5.8895,
+    "success_rate": 76.67,
+    "collision_rate": 23.33,
+    "length_mean": 26.2,
+    "train_time_sec": 116.47
+  },
+  {
+    "hyperparam": "lr",
+    "value": 0.001,
+    "return_mean": 15.1199,
+    "return_std": 7.741,
+    "success_rate": 40.0,
+    "collision_rate": 60.0,
+    "length_mean": 19.33,
+    "train_time_sec": 117.74
+  },
+  {
+    "hyperparam": "lr",
+    "value": 0.005,
+    "return_mean": 16.1585,
+    "return_std": 6.6163,
+    "success_rate": 56.67,
+    "collision_rate": 43.33,
+    "length_mean": 22.53,
+    "train_time_sec": 118.13
+  }
+]

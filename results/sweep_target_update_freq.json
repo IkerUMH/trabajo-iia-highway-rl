@@ -1,0 +1,52 @@
+[
+  {
+    "hyperparam": "target_update_freq",
+    "value": 1,
+    "return_mean": 21.0647,
+    "return_std": 0.8892,
+    "success_rate": 96.67,
+    "collision_rate": 3.33,
+    "length_mean": 30.0,
+    "train_time_sec": 122.31
+  },
+  {
+    "hyperparam": "target_update_freq",
+    "value": 10,
+    "return_mean": 21.0647,
+    "return_std": 0.8892,
+    "success_rate": 96.67,
+    "collision_rate": 3.33,
+    "length_mean": 30.0,
+    "train_time_sec": 117.05
+  },
+  {
+    "hyperparam": "target_update_freq",
+    "value": 50,
+    "return_mean": 20.8033,
+    "return_std": 3.4483,
+    "success_rate": 96.67,
+    "collision_rate": 3.33,
+    "length_mean": 29.13,
+    "train_time_sec": 118.34
+  },
+  {
+    "hyperparam": "target_update_freq",
+    "value": 200,
+    "return_mean": 11.7309,
+    "return_std": 6.3631,
+    "success_rate": 10.0,
+    "collision_rate": 90.0,
+    "length_mean": 14.63,
+    "train_time_sec": 118.47
+  },
+  {
+    "hyperparam": "target_update_freq",
+    "value": 500,
+    "return_mean": 12.2966,
+    "return_std": 5.4723,
+    "success_rate": 10.0,
+    "collision_rate": 90.0,
+    "length_mean": 15.17,
+    "train_time_sec": 118.18
+  }
+]
