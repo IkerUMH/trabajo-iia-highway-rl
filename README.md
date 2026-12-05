@@ -1,6 +1,6 @@
 # Conducción Autónoma Táctica en Autopista con DQN y Double DQN
 
-Trabajo práctico de la asignatura **Introducción a la Inteligencia Artificial** (3.º curso del Grado en Ciencia de Datos e IA — Universidad Miguel Hernández de Elche).
+Trabajo práctico de la asignatura **Introducción a la Inteligencia Artificial** (3º curso del Grado en Ciencia de Datos e IA — Universidad Miguel Hernández de Elche).
 
 **Autor:** Iker Erades Pavía
 
